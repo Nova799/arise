@@ -220,4 +220,12 @@ __marimo__/
 *.pdf
 *.mp3
 *.mp4
-*.db*
+*.db
+*.db-shm
+*.db-wal
+
+# Ignorer tous les fichiers stockés dans storage/scheduled_emails/
+storage/scheduled_emails/*
+
+# Conserver uniquement le fichier .gitkeep pour que Git crée le dossier
+!storage/scheduled_emails/.gitkeep
