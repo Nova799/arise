@@ -1,0 +1,34 @@
+# --- LangChain, LangGraph & LLM ---
+langchain==1.3.14
+langchain-core==1.5.3
+langchain-ollama==1.1.0
+langgraph==1.2.10
+langgraph-checkpoint==4.1.1
+langgraph-prebuilt==1.1.0
+langgraph-sdk==0.4.2
+ollama==0.6.2
+
+# --- Client WhatsApp (Neonize) ---
+neonize==0.4.3.post0
+protobuf==7.35.1
+
+# --- Planification & Horloge ---
+APScheduler==3.11.3
+tzlocal==5.4.4
+
+# --- Médias, Téléchargements & Cloud ---
+yt-dlp==2026.7.4
+cloudinary==1.45.0
+pillow==12.3.0
+python-magic==0.4.27
+
+# --- Web & Traitement de Données ---
+requests==2.34.2
+httpx==0.28.1
+beautifulsoup4==4.15.0
+duckdb==1.5.5
+
+# --- Sécurité, Configuration & Utilitaires ---
+cryptography==50.0.0
+pydantic==2.13.4
+python-dotenv==1.2.2
