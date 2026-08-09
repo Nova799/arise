@@ -217,5 +217,7 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-storage/scheduled_emails/*
+*.pdf
+*.mp3
+*.mp4
 *.db*
