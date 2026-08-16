@@ -157,7 +157,7 @@ model = main_model.with_fallbacks([rescue_model])
 agent = create_react_agent(
     model=model,
     tools=tools_lists,
-    debug=True,
+    # debug=True,
 )
 
 # Définition locale des enums compatibles avec Neonize client.py
